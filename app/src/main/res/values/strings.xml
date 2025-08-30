@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ads_space">Ads Space</string>
+
+    <string name="app_name">Bluetooth Battery Indicator</string>
+    <string name="app_name3">Bluetooth Device Battery Status</string>
+    <string name="appwidget_text">00</string>
+    <string name="bluetooth_device_type_classic">Classic</string>
+    <string name="bluetooth_device_type_dual">Dual</string>
+    <string name="bluetooth_device_type_le">LE</string>
+
+    <string name="mobile">Mobile</string>
+    <string name="native_body">Body</string>
+    <string name="native_headline">Headline</string>
+    <string name="native_media_view">Media View</string>
+
+    <string name="pc">Computer</string>
+
+    <string name="s1">Save image</string>
+    <string name="s2">Allow Ad to store image in Picture gallery?</string>
+    <string name="s3">Accept</string>
+    <string name="s4">Decline</string>
+    <string name="s5">Create calendar event</string>
+    <string name="s6">Allow Ad to create a calendar event?</string>
+    <string name="s7">Test Ad</string>
+    <string name="search_menu_title">Search</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+    <string name="string_0">0 Connected</string>
+    <string name="string_a2dp">Profile A2DP - audio high quality</string>
+    <string name="string_battery">Battery</string>
+    <string name="string_empty">No paired devices or\nbluetooth is disabled</string>
+    <string name="unknown_device">Unknown</string>
+    <string name="watch">Smart watch</string>
+    <string name="ads1">100% ads free experience with all features access.</string>
+</resources>

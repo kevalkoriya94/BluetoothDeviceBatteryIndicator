@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "726303765893",
+    "project_id": "bluetooth-device-shortcutmaker",
+    "storage_bucket": "bluetooth-device-shortcutmaker.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:726303765893:android:fbfced0eb5e4b632b400ec",
+        "android_client_info": {
+          "package_name": "com.bluetooth.device.battery.indicator.widget"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDRg2XxP00c5KTwAG9TmFRbwx3r6kxYDGI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:726303765893:android:acdd74fc3f33d09eb400ec",
+        "android_client_info": {
+          "package_name": "com.bluetooth.device.shortcutmaker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDRg2XxP00c5KTwAG9TmFRbwx3r6kxYDGI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
